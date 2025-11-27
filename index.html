@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Beta Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Calibri, Impact, "Copper Black", sans-serif;
+      background: linear-gradient(to bottom right, #1e90ff, #ffffff);
+      color: #000;
+    }
+    header {
+      padding: 20px;
+      font-family: "Copper Black", Impact, Calibri, sans-serif;
+      font-size: 36px;
+      color: #003366;
+      text-align: center;
+      background: rgba(255,255,255,0.6);
+      backdrop-filter: blur(6px);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    section {
+      padding: 60px 20px;
+      text-align: center;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      font-family: Impact, Calibri, sans-serif;
+      font-size: 28px;
+      color: #004080;
+      margin-bottom: 20px;
+      position: relative;
+    }
+    h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: #004080;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+    p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: 0 auto 30px;
+      line-height: 1.6;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .skill-box {
+      padding: 25px;
+      background: rgba(255,255,255,0.85);
+      border-radius: 16px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .skill-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.25);
+    }
+    .skill-box h3 {
+      margin-top: 0;
+      font-size: 22px;
+      color: #003366;
+    }
+    footer {
+      padding: 20px;
+      background: rgba(255,255,255,0.7);
+      font-size: 14px;
+      text-align: center;
+      margin-top: 40px;
+      box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    Welcome to My Portfolio
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>Hello, my name is Arehone. I am creative and I care about kindness. I use my skills in design, leadership, and communication to fight bullying and to make learning safe and fun.</p>
+  </section>
+
+  <section>
+    <h2>My Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-box">
+        <h3>Empathy</h3>
+        <p>I understand how others feel and create safe spaces for them to share.</p>
+      </div>
+      <div class="skill-box">
+        <h3>Leadership</h3>
+        <p>I lead teams to build anti-bullying activities and positive school projects.</p>
+      </div>
+      <div class="skill-box">
+        <h3>Visual Design</h3>
+        <p>I make posters and infographics to raise awareness and promote kindness.</p>
+      </div>
+      <div class="skill-box">
+        <h3>Communication</h3>
+        <p>I talk with students to keep them informed and involved in prevention efforts.</p>
+      </div>
+      <div class="skill-box">
+        <h3>Inclusivity</h3>
+        <p>I make sure all students, no matter their language, have access to support.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-box">
+        <h3>Web Design</h3>
+        <p>I use HTML, CSS, and JavaScript to build websites that share positive messages and interactive stories.</p>
+      </div>
+      <div class="skill-box">
+        <h3>Text Formatting</h3>
+        <p>I use Markdown and LaTeX to make documents clear and easy to read, especially for school projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Interactive Preview</h2>
+    <p>Hover over each skill card to see it animate. This shows how I add simple interaction to my designs.</p>
+  </section>
+
+  <footer>
+    • My Modern Beta Portfolio
+  </footer>
+</body>
+</html>
